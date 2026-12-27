@@ -19,12 +19,12 @@ I originally built this point-to-point hardware prototype **2 years ago**, and i
 ## 📸 Circuit Diagram & Hardware Build
 
 ### Handwritten Schematic (v1.0)
-![Automatic Street Light Circuit Diagram](Automatic_Street_Light_Triac_version_1.0_Circuit_Diagram.jpg)
+![Automatic Street Light Circuit Diagram](Automatic_Street_Light_Triac_version_1.0_Circuit_Diagram.jpeg)
 
 ### Point-to-Point Hardware Prototype (2 Years Old!)
 | Front View | Angle View |
 | :---: | :---: |
-| ![Hardware View 1](Automatic_Street_Light_Triac_version_1.0_view1.jpg) | ![Hardware View 2](Automatic_Street_Light_Triac_version_1.0_view2.jpg) |
+| ![Hardware View 1](Automatic_Street_Light_Triac_version_1.0_view1.jpeg) | ![Hardware View 2](Automatic_Street_Light_Triac_version_1.0_view2.jpeg) |
 
 ---
 
