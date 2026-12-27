@@ -6,6 +6,12 @@ I originally built this point-to-point hardware prototype **2 years ago**, and i
 
 ---
 
+
+https://github.com/user-attachments/assets/0224d46e-7cba-4be8-a437-e95d7f23e844
+
+
+
+
 ## ⚠️ HIGH VOLTAGE SAFETY WARNING
 
 > **DANGER — NON-ISOLATED MAINS CIRCUIT!**
